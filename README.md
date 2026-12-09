@@ -1,16 +1,27 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="anridro — Китайский тигр" width="100%">
+</p>
 
-<!--
-**anridro/anridro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">虎 · Привет, я anridro</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+Делаю свои сервисы и держу их на своих серверах:<br>
+астрологию и Ба Цзы, домашний NAS, VPS и Telegram-ботов.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🏮 Проекты
+
+| | Проект | О чём |
+|---|---|---|
+| 星 | **Астропрогноз** | Сайт гороскопов, Ба Цзы и нумерологии с личными кабинетами и Telegram-ботом |
+| 📺 | [**youtube-live-monitor**](https://github.com/anridro/youtube-live-monitor) | Следит за прямыми эфирами YouTube и шлёт уведомления в Telegram |
+
+### 🐉 Чем пользуюсь
+
+`Docker` · `Caddy` · `Node.js` · `SQLite` · `Telegram Bot API` · `Linux VPS` · `TerraMaster NAS`
+
+---
+
+<p align="center"><sub>Тигр 虎 — знак силы и смелости · 王 на лбу — «правитель»</sub></p>

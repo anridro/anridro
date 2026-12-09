@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+<defs>
+ <linearGradient id="band" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a0a0c"/><stop offset=".5" stop-color="#7a1416"/><stop offset="1" stop-color="#3a0a0c"/></linearGradient>
+ <pattern id="lat" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 12h8v-8h8v8h8 M12 0v4 M12 16v8 M4 24v-8h8 M20 24v-8h-8" fill="none" stroke="#e3b04b" stroke-width="1.5" opacity=".35"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#band)"/>
+<rect x="10" y="10" width="1180" height="280" rx="12" fill="none" stroke="#e3b04b" stroke-width="3"/>
+<rect x="22" y="22" width="1156" height="22" fill="url(#lat)"/><rect x="22" y="256" width="1156" height="22" fill="url(#lat)"/>
+<g fill="none" stroke="#e3b04b" stroke-width="3" stroke-linecap="round" opacity=".8">
+ <path d="M900 120 q0-22 20-22 q4-18 22-14 q16 4 14 20 q-2 12-14 12 q-9 0-9-9"/>
+ <path d="M1010 200 q0-22 20-22 q4-18 22-14 q16 4 14 20 q-2 12-14 12 q-9 0-9-9"/>
+</g>
+<!-- lanterns -->
+<g transform="translate(1110 44)"><line x1="0" y1="0" x2="0" y2="30" stroke="#e3b04b" stroke-width="2"/><ellipse cx="0" cy="62" rx="24" ry="32" fill="#c0392b" stroke="#e3b04b" stroke-width="2"/><rect x="-12" y="28" width="24" height="6" fill="#e3b04b"/><rect x="-12" y="90" width="24" height="6" fill="#e3b04b"/><path d="M0 96v22M-5 96v18M5 96v18" stroke="#e3b04b" stroke-width="1.5"/></g>
+<g transform="translate(1060 44) scale(.75)"><line x1="0" y1="0" x2="0" y2="30" stroke="#e3b04b" stroke-width="2"/><ellipse cx="0" cy="62" rx="24" ry="32" fill="#c0392b" stroke="#e3b04b" stroke-width="2"/><rect x="-12" y="28" width="24" height="6" fill="#e3b04b"/><rect x="-12" y="90" width="24" height="6" fill="#e3b04b"/><path d="M0 96v22M-5 96v18M5 96v18" stroke="#e3b04b" stroke-width="1.5"/></g>
+<svg x="60" y="50" width="200" height="200" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="tbg" cx="50%" cy="45%" r="60%">
+      <stop offset="0" stop-color="#8e1b1d"/><stop offset="1" stop-color="#3a0a0c"/>
+    </radialGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3a23a"/><stop offset="1" stop-color="#d9711f"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- gold ring with lattice ticks -->
+  <circle cx="256" cy="256" r="236" fill="none" stroke="#e3b04b" stroke-width="6"/>
+  <circle cx="256" cy="256" r="222" fill="none" stroke="#e3b04b" stroke-width="2" stroke-dasharray="10 8"/>
+  <!-- corner clouds -->
+  <g fill="none" stroke="#e3b04b" stroke-width="5" stroke-linecap="round" opacity=".9">
+    <path d="M70 430 q0-28 26-28 q4-22 28-18 q20 4 18 26 q-2 16-18 16 q-12 0-12-12"/>
+    <path d="M442 430 q0-28-26-28 q-4-22-28-18 q-20 4-18 26 q2 16 18 16 q12 0 12-12"/>
+  </g>
+  <!-- ears -->
+  <circle cx="150" cy="150" r="58" fill="url(#fur)" stroke="#1d0b06" stroke-width="6"/>
+  <circle cx="362" cy="150" r="58" fill="url(#fur)" stroke="#1d0b06" stroke-width="6"/>
+  <circle cx="154" cy="156" r="30" fill="#f7e6c4"/>
+  <circle cx="358" cy="156" r="30" fill="#f7e6c4"/>
+  <!-- head -->
+  <ellipse cx="256" cy="282" rx="176" ry="158" fill="url(#fur)" stroke="#1d0b06" stroke-width="7"/>
+  <!-- side stripes -->
+  <g fill="#1d0b06">
+    <path d="M84 240 q40 6 70 26 q-40 0-74 -6z"/>
+    <path d="M82 292 q44 0 76 18 q-44 6-78 -2z"/>
+    <path d="M94 344 q38-4 66 10 q-36 10-62 4z"/>
+    <path d="M428 240 q-40 6-70 26 q40 0 74 -6z"/>
+    <path d="M430 292 q-44 0-76 18 q44 6 78 -2z"/>
+    <path d="M418 344 q-38-4-66 10 q36 10 62 4z"/>
+    <!-- 王 on forehead -->
+    <rect x="216" y="150" width="80" height="12" rx="6"/>
+    <rect x="224" y="178" width="64" height="11" rx="5"/>
+    <rect x="212" y="206" width="88" height="12" rx="6"/>
+    <rect x="250" y="150" width="12" height="68" rx="5"/>
+    <!-- brow stripes -->
+    <path d="M176 196 q20 6 30 22 q-24-4-36-14z"/>
+    <path d="M336 196 q-20 6-30 22 q24-4 36-14z"/>
+  </g>
+  <!-- muzzle -->
+  <ellipse cx="208" cy="348" rx="70" ry="54" fill="#f7e6c4"/>
+  <ellipse cx="304" cy="348" rx="70" ry="54" fill="#f7e6c4"/>
+  <ellipse cx="256" cy="392" rx="46" ry="30" fill="#f7e6c4"/>
+  <!-- eyes -->
+  <g stroke="#1d0b06" stroke-width="6">
+    <path d="M150 262 q42-34 84 0 q-42 26-84 0z" fill="#f4d23c"/>
+    <path d="M278 262 q42-34 84 0 q-42 26-84 0z" fill="#f4d23c"/>
+  </g>
+  <ellipse cx="192" cy="262" rx="9" ry="17" fill="#1d0b06"/>
+  <ellipse cx="320" cy="262" rx="9" ry="17" fill="#1d0b06"/>
+  <circle cx="196" cy="254" r="4" fill="#fff"/>
+  <circle cx="324" cy="254" r="4" fill="#fff"/>
+  <!-- nose and mouth -->
+  <path d="M228 318 h56 q0 20-28 34 q-28-14-28-34z" fill="#c0392b" stroke="#1d0b06" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M256 352 v18 q-16 20-40 10 M256 370 q16 20 40 10" fill="none" stroke="#1d0b06" stroke-width="6" stroke-linecap="round"/>
+  <!-- whisker dots -->
+  <g fill="#1d0b06"><circle cx="190" cy="350" r="5"/><circle cx="206" cy="366" r="5"/><circle cx="178" cy="370" r="5"/>
+  <circle cx="322" cy="350" r="5"/><circle cx="306" cy="366" r="5"/><circle cx="334" cy="370" r="5"/></g>
+  <!-- whiskers -->
+  <g stroke="#1d0b06" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M150 350 q-40-8-80-2"/><path d="M152 370 q-40 4-76 18"/>
+    <path d="M362 350 q40-8 80-2"/><path d="M360 370 q40 4 76 18"/>
+  </g>
+</svg>
+<text x="300" y="150" font-family="Georgia,'Times New Roman',serif" font-size="78" font-weight="700" fill="#e3b04b" letter-spacing="4">anridro</text>
+<text x="304" y="200" font-family="Georgia,'Times New Roman',serif" font-size="26" fill="#f7e6c4" letter-spacing="2">Астрология · Ба Цзы · самохостинг · автоматизация</text>
+<!-- seal -->
+<g transform="translate(760 96)"><rect width="64" height="64" rx="6" fill="#c0392b"/><rect x="5" y="5" width="54" height="54" rx="4" fill="none" stroke="#f7e6c4" stroke-width="2"/>
+<g fill="#f7e6c4"><rect x="16" y="16" width="32" height="5"/><rect x="20" y="29" width="24" height="5"/><rect x="14" y="43" width="36" height="5"/><rect x="29.5" y="16" width="5" height="32"/></g></g>
+</svg>
