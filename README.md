@@ -52,4 +52,4 @@ docker run -d --name tagwatch -p 8080:8080 -v ./data:/data ghcr.io/anridro/tagwa
 
 ---
 
-<p align="center"><sub>Тигр 虎 — знак силы и смелости · 王 на лбу — «правитель»</sub></p>
+<p align="center"><sub>Тигр 虎 — знак силы и смелости · знак 王 на лбу — «правитель»</sub></p>
