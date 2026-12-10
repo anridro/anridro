@@ -17,7 +17,21 @@
 |---|---|---|
 | 星 | **Сайт** | Сайт с личными кабинетами и Telegram-ботом |
 | 📡 | [**LiveRadar**](https://github.com/anridro/liveradar) | Следит за прямыми эфирами YouTube, Twitch и Kick: расширения для браузеров, приложение для Android с виджетом, сервер для NAS и роутера с уведомлениями в Telegram |
+| 🎵 | [**Qwidamp**](https://github.com/anridro/qwidamp) | Яндекс Музыка в интерфейсе Winamp 2 для Android и магнитол Teyes: Моя волна, FLAC, визуализация Milkdrop, радио, NAS, фильтр ИИ-музыки, виджеты |
 | 🔭 | [**Tagwatch**](https://github.com/anridro/tagwatch) | Следит за новыми релизами программ на GitHub, Gitea и Codeberg: версия, дата, платформы сборок |
+
+### 🎵 Qwidamp
+
+Яндекс Музыка в настоящем Winamp 2 (Webamp) — для телефона и автомагнитолы. «Моя волна», любимое, подборки и чарт; качество до FLAC с переключением на лету; визуализация Milkdrop; классические скины `.wsz`; ~1400 радиостанций и PromoDJ; музыка с NAS по сети; свободная музыка Jamendo. Умеет не играть треки, которые Яндекс пометил как созданные ИИ. Пять виджетов на рабочий стол, обновляется сам.
+
+<p>
+  <a href="https://github.com/anridro/qwidamp"><img src="https://github.com/anridro/qwidamp/raw/main/docs/phone.png" width="230" alt="Qwidamp на телефоне"></a>
+  <a href="https://github.com/anridro/qwidamp"><img src="https://github.com/anridro/qwidamp/raw/main/docs/widgets.png" width="230" alt="Виджеты Qwidamp"></a>
+</p>
+<p>
+  <a href="https://github.com/anridro/qwidamp/releases/latest"><b>📱 Скачать для Android</b></a> ·
+  <a href="https://github.com/anridro/qwidamp/blob/main/CHANGELOG.md"><b>📝 Что нового</b></a>
+</p>
 
 ### 📡 LiveRadar
 
@@ -46,7 +60,7 @@ docker run -d --name tagwatch -p 8080:8080 -v ./data:/data ghcr.io/anridro/tagwa
 
 ### 🐉 Чем пользуюсь
 
-`Docker` · `Caddy` · `Node.js` · `SQLite` · `Telegram Bot API` · `Linux VPS` · `TerraMaster NAS`
+`Docker` · `Caddy` · `Node.js` · `SQLite` · `Android (Java)` · `Webamp` · `GitHub Actions` · `Telegram Bot API` · `Linux VPS` · `TerraMaster NAS`
 
 ---
 
