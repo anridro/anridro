@@ -16,8 +16,8 @@
 | | Проект | О чём |
 |---|---|---|
 | 星 | **Астропрогноз** | Сайт с личными кабинетами и Telegram-ботом |
-| 📺 | [**youtube-live-monitor**](https://github.com/anridro/youtube-live-monitor) | Следит за прямыми эфирами YouTube и шлёт уведомления в Telegram |
-| 🔭 | [**Софтмонитор**](https://github.com/anridro/softmonitor) | Следит за новыми релизами программ на GitHub, Gitea и Codeberg: версия, дата, платформы сборок |
+| 📺 | [**Liveradar**](https://github.com/anridro/liveradar) | Следит за прямыми эфирами YouTube и шлёт уведомления в Telegram |
+| 🔭 | [**tagwatch**](https://github.com/anridro/softmonitor) | Следит за новыми релизами программ на GitHub, Gitea и Codeberg: версия, дата, платформы сборок |
 
 ### 🔭 Софтмонитор
 
