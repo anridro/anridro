@@ -15,7 +15,7 @@
 
 | | Проект | О чём |
 |---|---|---|
-| 星 | **Астропрогноз** | Сайт с личными кабинетами и Telegram-ботом |
+| 星 | **Сайт** | Сайт с личными кабинетами и Telegram-ботом |
 | 📡 | [**LiveRadar**](https://github.com/anridro/liveradar) | Следит за прямыми эфирами YouTube, Twitch и Kick: расширения для браузеров, приложение для Android с виджетом, сервер для NAS и роутера с уведомлениями в Telegram |
 | 🔭 | [**Tagwatch**](https://github.com/anridro/tagwatch) | Следит за новыми релизами программ на GitHub, Gitea и Codeberg: версия, дата, платформы сборок |
 
