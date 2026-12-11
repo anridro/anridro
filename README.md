@@ -17,7 +17,7 @@
 |---|---|---|
 | 星 | **Сайт** | Сайт с личными кабинетами и Telegram-ботом |
 | 📡 | [**LiveRadar**](https://github.com/anridro/liveradar) | Следит за прямыми эфирами YouTube, Twitch и Kick: расширения для браузеров, приложение для Android с виджетом, сервер для NAS и роутера с уведомлениями в Telegram |
-| 🎵 | [**Qwidamp**](https://github.com/anridro/qwidamp) | Яндекс Музыка в интерфейсе Winamp 2 для Android и магнитол Teyes: Моя волна, FLAC, визуализация Milkdrop, радио, NAS, фильтр ИИ-музыки, виджеты |
+| 🎵 | [**Qwidamp**](https://github.com/anridro/qwidamp) | Яндекс Музыка в интерфейсе Winamp 2 для Android устройств и авто магнитол: Моя волна, FLAC, визуализация Milkdrop, радио, NAS, фильтр ИИ-музыки, виджеты |
 | 🔭 | [**Tagwatch**](https://github.com/anridro/tagwatch) | Следит за новыми релизами программ на GitHub, Gitea и Codeberg: версия, дата, платформы сборок |
 
 ### 🎵 Qwidamp
