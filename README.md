@@ -9,6 +9,13 @@
 домашний NAS, VPS и Telegram-боты.
 </p>
 
+<p align="center">
+  <img alt="Просмотров профиля" src="https://komarev.com/ghpvc/?username=anridro&label=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%BE%D0%B2%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F&color=1f6feb">
+  <a href="https://github.com/anridro/qwidamp/releases"><img alt="Qwidamp" src="https://img.shields.io/github/downloads/anridro/qwidamp/total?label=Qwidamp&color=2ea043"></a>
+  <a href="https://github.com/anridro/liveradar/releases"><img alt="LiveRadar" src="https://img.shields.io/github/downloads/anridro/liveradar/total?label=LiveRadar&color=2ea043"></a>
+  <a href="https://github.com/anridro/tagwatch/releases"><img alt="Tagwatch" src="https://img.shields.io/github/downloads/anridro/tagwatch/total?label=Tagwatch&color=2ea043"></a>
+</p>
+
 ---
 
 ### 🏮 Проекты
