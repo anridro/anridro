@@ -13,6 +13,7 @@
   <img alt="Просмотров профиля" src="https://komarev.com/ghpvc/?username=anridro&label=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%BE%D0%B2%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F&color=1f6feb">
   <a href="https://github.com/anridro/qwidamp/releases"><img alt="Qwidamp" src="https://img.shields.io/github/downloads/anridro/qwidamp/total?label=Qwidamp&color=2ea043"></a>
   <a href="https://github.com/anridro/liveradar/releases"><img alt="LiveRadar" src="https://img.shields.io/github/downloads/anridro/liveradar/total?label=LiveRadar&color=2ea043"></a>
+  <a href="https://github.com/anridro/aimp-yandex-music/releases"><img alt="Яндекс Музыка для AIMP" src="https://img.shields.io/github/downloads/anridro/aimp-yandex-music/total?label=AIMP%20%D0%BF%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD&color=2ea043"></a>
   <a href="https://github.com/anridro/tagwatch/releases"><img alt="Tagwatch" src="https://img.shields.io/github/downloads/anridro/tagwatch/total?label=Tagwatch&color=2ea043"></a>
 </p>
 
@@ -25,6 +26,7 @@
 | 星 | **Сайт** | Сайт с личными кабинетами и Telegram-ботом |
 | 📡 | [**LiveRadar**](https://github.com/anridro/liveradar) | Следит за прямыми эфирами YouTube, Twitch и Kick: расширения для браузеров, приложение для Android с виджетом, сервер для NAS и роутера с уведомлениями в Telegram |
 | 🎵 | [**Qwidamp**](https://github.com/anridro/qwidamp) | Плеер Яндекс Музыки в интерфейсе Webamp (Winamp 2) — для Android и Windows, авто магнитол и браузеров: Моя волна, FLAC, визуализация Milkdrop, радио, NAS, фильтр ИИ-музыки, виджеты |
+| 🎧 | [**Яндекс Музыка для AIMP**](https://github.com/anridro/aimp-yandex-music) | Плагин для плеера AIMP на Windows: Моя волна, «Мне нравится», плейлисты, поиск и чарт прямо в AIMP; FLAC, лайк и дизлайк горячей клавишей, фильтр ИИ-музыки · *бета* |
 | 🔭 | [**Tagwatch**](https://github.com/anridro/tagwatch) | Следит за новыми релизами программ на GitHub, Gitea и Codeberg: версия, дата, платформы сборок |
 
 ### 🎵 Qwidamp
@@ -38,6 +40,16 @@
 <p>
   <a href="https://github.com/anridro/qwidamp/releases/latest"><b>📱 Скачать для Android</b></a> ·
   <a href="https://github.com/anridro/qwidamp/blob/main/CHANGELOG.md"><b>📝 Что нового</b></a>
+</p>
+
+### 🎧 Яндекс Музыка для AIMP
+
+Плагин для плеера [AIMP](https://www.aimp.ru) на Windows: Яндекс Музыка прямо в AIMP, без браузера и официального приложения. «Моя волна» (бесконечная), «Мне нравится», ваши плейлисты, поиск и чарт открываются обычными плейлистами AIMP. Качество до FLAC с переключением прямо в меню, лайк и дизлайк текущего трека горячей клавишей, пропуск ИИ-музыки, обложки, обновляется сам. Сейчас в бете.
+
+<p>
+  <a href="https://github.com/anridro/aimp-yandex-music/releases"><b>⬇ Скачать для AIMP</b></a> ·
+  <a href="https://github.com/anridro/aimp-yandex-music#установка"><b>🔧 Установка</b></a> ·
+  <a href="https://github.com/anridro/aimp-yandex-music/blob/main/CHANGELOG.md"><b>📝 Что нового</b></a>
 </p>
 
 ### 📡 LiveRadar
@@ -67,7 +79,7 @@ docker run -d --name tagwatch -p 8080:8080 -v ./data:/data ghcr.io/anridro/tagwa
 
 ### 🐉 Чем пользуюсь
 
-`Docker` · `Caddy` · `Node.js` · `SQLite` · `Android (Java)` · `Webamp` · `GitHub Actions` · `Telegram Bot API` · `Linux VPS` · `TerraMaster NAS`
+`Docker` · `Caddy` · `Node.js` · `SQLite` · `Android (Java)` · `C# / .NET` · `Webamp` · `GitHub Actions` · `Telegram Bot API` · `Linux VPS` · `TerraMaster NAS`
 
 ---
 
