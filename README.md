@@ -23,7 +23,6 @@
 
 | | Проект | О чём |
 |---|---|---|
-| 星 | **Сайт** | Сайт с личными кабинетами и Telegram-ботом |
 | 📡 | [**LiveRadar**](https://github.com/anridro/liveradar) | Следит за прямыми эфирами YouTube, Twitch и Kick: расширения для браузеров, приложение для Android с виджетом, сервер для NAS и роутера с уведомлениями в Telegram |
 | 🎵 | [**Qwidamp**](https://github.com/anridro/qwidamp) | Плеер Яндекс Музыки в интерфейсе Webamp (Winamp 2) — для Android и Windows, авто магнитол и браузеров: Моя волна, FLAC, визуализация Milkdrop, радио, NAS, фильтр ИИ-музыки, виджеты |
 | 🎧 | [**Яндекс Музыка для AIMP**](https://github.com/anridro/aimp-yandex-music) | Плагин для плеера AIMP на Windows: Моя волна, «Мне нравится», плейлисты, поиск и чарт прямо в AIMP; FLAC, лайк и дизлайк горячей клавишей, фильтр ИИ-музыки · *бета* |
@@ -47,7 +46,7 @@
 Плагин для плеера [AIMP](https://www.aimp.ru) на Windows: Яндекс Музыка прямо в AIMP, без браузера и официального приложения. «Моя волна» (бесконечная), «Мне нравится», ваши плейлисты, поиск и чарт открываются обычными плейлистами AIMP. Качество до FLAC с переключением прямо в меню, лайк и дизлайк текущего трека горячей клавишей, пропуск ИИ-музыки, обложки, обновляется сам. Сейчас в бете.
 
 <p>
-  <a href="https://github.com/anridro/aimp-yandex-music/releases"><b>⬇ Скачать для AIMP</b></a> ·
+  <a href="https://github.com/anridro/aimp-yandex-music/releases/tag/v0.1.0-beta.6"><b>⬇ Скачать бету для AIMP</b></a> ·
   <a href="https://github.com/anridro/aimp-yandex-music#установка"><b>🔧 Установка</b></a> ·
   <a href="https://github.com/anridro/aimp-yandex-music/blob/main/CHANGELOG.md"><b>📝 Что нового</b></a>
 </p>
@@ -58,7 +57,7 @@
 
 <p>
   <a href="https://github.com/anridro/liveradar/releases/latest"><b>📱 Приложение для Android</b></a> ·
-  <a href="https://github.com/anridro/liveradar/blob/main/INSTALL.md"><b>🧩 Расширение для Chrome и Firefox</b></a> ·
+  <a href="https://github.com/anridro/liveradar/releases/latest"><b>🧩 Скачать расширения Chrome / Firefox (ZIP)</b></a> ·
   <a href="https://github.com/anridro/liveradar/tree/main/nas"><b>🐳 Сервер для NAS</b></a> ·
   <a href="https://github.com/anridro/liveradar/tree/main/router"><b>📶 Роутер</b></a>
 </p>
