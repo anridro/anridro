@@ -24,7 +24,7 @@
 | | Проект | О чём |
 |---|---|---|
 | 📡 | [**LiveRadar**](https://github.com/anridro/liveradar) | Следит за прямыми эфирами YouTube, Twitch и Kick: расширения для браузеров, приложение для Android с виджетом, сервер для NAS и роутера с уведомлениями в Telegram |
-| 🎵 | [**Qwidamp**](https://github.com/anridro/qwidamp) | Плеер Яндекс Музыки в интерфейсе Webamp (Winamp 2) — для Android и Windows, авто магнитол и браузеров: Моя волна, FLAC, визуализация Milkdrop, радио, NAS, фильтр ИИ-музыки, виджеты |
+| 🎵 | [**Qwidamp**](https://github.com/anridro/qwidamp) | Плеер Яндекс Музыки в интерфейсе Webamp (Winamp 2) — для Android и Windows, авто магнитол и браузеров: Моя волна, FLAC, визуализация Milkdrop, радио, проигрывание по сети музыки расположенной в NAS и других сетевых хранилищах, фильтр ИИ-музыки, виджеты |
 | 🎧 | [**Яндекс Музыка для AIMP**](https://github.com/anridro/aimp-yandex-music) | Плагин для плеера AIMP на Windows: Моя волна, «Мне нравится», плейлисты, поиск и чарт прямо в AIMP; FLAC, лайк и дизлайк горячей клавишей, фильтр ИИ-музыки · *бета* |
 | 🔭 | [**Tagwatch**](https://github.com/anridro/tagwatch) | Следит за новыми релизами программ на GitHub, Gitea и Codeberg: версия, дата, платформы сборок |
 
