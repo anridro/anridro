@@ -1,85 +1,86 @@
+<p align="center"><b>English</b> · <a href="README.ru.md">Русский</a></p>
+
+<h3 align="center">虎 · Hi, I’m anridro</h3>
+
 <p align="center">
-  <img src="assets/banner.svg" alt="anridro — Китайский тигр" width="100%">
+I build music players, desktop gadgets and tools for tracking live streams and software releases.<br>
+I run my own services on a home NAS and a VPS, and use Telegram bots for notifications.
 </p>
 
-<h3 align="center">虎 · Привет, я anridro</h3>
-
 <p align="center">
-Пишу софт, делаю свои сервисы и держу их на своих серверах, для этого использую:<br>
-домашний NAS, VPS и Telegram-боты.
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=anridro&label=Views&color=1f6feb">
 </p>
 
 <p align="center">
-  <img alt="Просмотров профиля" src="https://komarev.com/ghpvc/?username=anridro&label=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%BE%D0%B2%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F&color=1f6feb">
+  <strong>Release downloads</strong><br>
   <a href="https://github.com/anridro/qwidamp/releases"><img alt="Qwidamp" src="https://img.shields.io/github/downloads/anridro/qwidamp/total?label=Qwidamp&color=2ea043"></a>
   <a href="https://github.com/anridro/liveradar/releases"><img alt="LiveRadar" src="https://img.shields.io/github/downloads/anridro/liveradar/total?label=LiveRadar&color=2ea043"></a>
-  <a href="https://github.com/anridro/aimp-yandex-music/releases"><img alt="Яндекс Музыка для AIMP" src="https://img.shields.io/github/downloads/anridro/aimp-yandex-music/total?label=AIMP%20%D0%BF%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD&color=2ea043"></a>
+  <a href="https://github.com/anridro/aimp-yandex-music/releases"><img alt="Yandex Music for AIMP" src="https://img.shields.io/github/downloads/anridro/aimp-yandex-music/total?label=AIMP&color=2ea043"></a>
   <a href="https://github.com/anridro/tagwatch/releases"><img alt="Tagwatch" src="https://img.shields.io/github/downloads/anridro/tagwatch/total?label=Tagwatch&color=2ea043"></a>
 </p>
 
 ---
 
-### 🏮 Проекты
+### 🏮 Projects
 
-| | Проект | О чём |
+| | Project | What it does |
 |---|---|---|
-| 📡 | [**LiveRadar**](https://github.com/anridro/liveradar) | Следит за прямыми эфирами YouTube, Twitch и Kick: расширения для браузеров, приложение для Android с виджетом, сервер для NAS и роутера с уведомлениями в Telegram |
-| 🎵 | [**Qwidamp**](https://github.com/anridro/qwidamp) | Плеер Яндекс Музыки в интерфейсе Webamp (Winamp 2) — для Android и Windows, авто магнитол и браузеров: Моя волна, FLAC, визуализация Milkdrop, радио, проигрывание по сети музыки расположенной в NAS и других сетевых хранилищах, фильтр ИИ-музыки, виджеты |
-| 🎧 | [**Яндекс Музыка для AIMP**](https://github.com/anridro/aimp-yandex-music) | Плагин для плеера AIMP на Windows: Моя волна, «Мне нравится», плейлисты, поиск и чарт прямо в AIMP; FLAC, лайк и дизлайк горячей клавишей, фильтр ИИ-музыки · *бета* |
-| 🔭 | [**Tagwatch**](https://github.com/anridro/tagwatch) | Следит за новыми релизами программ на GitHub, Gitea и Codeberg: версия, дата, платформы сборок |
+| 📡 | [**LiveRadar**](https://github.com/anridro/liveradar) | Get alerts when YouTube, Twitch or Kick channels go live. Available for Android, browsers, NAS devices and routers. |
+| 🎵 | [**Qwidamp**](https://github.com/anridro/qwidamp) | Play Yandex Music, internet radio and music from your NAS in a classic Winamp-style interface. |
+| 🎧 | [**Yandex Music for AIMP**](https://github.com/anridro/aimp-yandex-music) | Listen to Yandex Music directly in AIMP on Windows. *Beta.* |
+| 🔭 | [**Tagwatch**](https://github.com/anridro/tagwatch) | Track software releases across GitHub, Gitea and Codeberg. |
+| 🌦️ | [**WeatherCenter NG**](https://github.com/anridro/WeatherCenterNG/blob/main/README.en.md) | A Windows desktop gadget with a vertical seven-day forecast. Russian interface. Public downloads are on hold pending clarification of redistribution rights. |
 
 ### 🎵 Qwidamp
 
-Плеер Яндекс Музыки в интерфейсе Webamp (Winamp 2) — для Android и Windows: телефон, автомагнитола, компьютер и браузер. «Моя волна», любимое, подборки и чарт; качество до FLAC с переключением на лету; визуализация Milkdrop; классические скины `.wsz`; ~1400 радиостанций; музыка с NAS по сети; свободная музыка Jamendo. Умеет пропускать треки, которые Яндекс пометил как созданные ИИ. Пять виджетов на рабочий стол, обновляется сам.
+Qwidamp brings the classic Winamp 2 layout to phones, Android car stereos, Windows PCs and browsers through Webamp. Listen to My Wave, favorites, curated mixes and charts, or browse around 1,400 radio stations, Jamendo and your NAS library.
+
+Switch audio quality up to FLAC during playback, load `.wsz` skins and enjoy MilkDrop visualizations. You can also skip tracks Yandex labels as AI-generated. Qwidamp includes five home screen widgets and automatic updates.
 
 <p>
-  <a href="https://github.com/anridro/qwidamp"><img src="https://github.com/anridro/qwidamp/raw/main/docs/phone.png" width="230" alt="Qwidamp на телефоне"></a>
-  <a href="https://github.com/anridro/qwidamp"><img src="https://github.com/anridro/qwidamp/raw/main/docs/widgets.png" width="230" alt="Виджеты Qwidamp"></a>
+  <a href="https://github.com/anridro/qwidamp"><img src="https://github.com/anridro/qwidamp/raw/main/docs/phone.png" width="230" alt="Qwidamp on Android"></a>
+  <a href="https://github.com/anridro/qwidamp"><img src="https://github.com/anridro/qwidamp/raw/main/docs/widgets.png" width="230" alt="Qwidamp widgets"></a>
 </p>
 <p>
-  <a href="https://github.com/anridro/qwidamp/releases/latest"><b>📱 Скачать для Android</b></a> ·
-  <a href="https://github.com/anridro/qwidamp/blob/main/CHANGELOG.md"><b>📝 Что нового</b></a>
+  <a href="https://github.com/anridro/qwidamp/releases/latest"><b>📱 Download for Android</b></a> ·
+  <a href="https://github.com/anridro/qwidamp/blob/main/CHANGELOG.md"><b>📝 Changelog</b></a>
 </p>
 
-### 🎧 Яндекс Музыка для AIMP
+### 🎧 Yandex Music for AIMP
 
-Плагин для плеера [AIMP](https://www.aimp.ru) на Windows: Яндекс Музыка прямо в AIMP, без браузера и официального приложения. «Моя волна» (бесконечная), «Мне нравится», ваши плейлисты, поиск и чарт открываются обычными плейлистами AIMP. Качество до FLAC с переключением прямо в меню, лайк и дизлайк текущего трека горячей клавишей, пропуск ИИ-музыки, обложки, обновляется сам. Сейчас в бете.
+Open My Wave, liked tracks, playlists, search results and charts as regular [AIMP](https://www.aimp.ru) playlists on Windows. Change audio quality up to FLAC from the player menu, rate tracks with keyboard shortcuts and skip AI-generated music. The beta also supports cover art and automatic updates.
 
 <p>
-  <a href="https://github.com/anridro/aimp-yandex-music/releases/tag/v0.1.0-beta.6"><b>⬇ Скачать бету для AIMP</b></a> ·
-  <a href="https://github.com/anridro/aimp-yandex-music#установка"><b>🔧 Установка</b></a> ·
-  <a href="https://github.com/anridro/aimp-yandex-music/blob/main/CHANGELOG.md"><b>📝 Что нового</b></a>
+  <a href="https://github.com/anridro/aimp-yandex-music/releases/tag/v0.1.0-beta.6"><b>⬇ Download the AIMP beta</b></a> ·
+  <a href="https://github.com/anridro/aimp-yandex-music#установка"><b>🔧 Installation guide</b></a> ·
+  <a href="https://github.com/anridro/aimp-yandex-music/blob/main/CHANGELOG.md"><b>📝 Changelog</b></a>
 </p>
 
 ### 📡 LiveRadar
 
-Сообщает, когда на выбранных каналах YouTube, Twitch и Kick начался эфир: островок «В эфире» с сортировкой по зрителям, таймер эфира, табло «Сейчас в эфире» в Telegram. Версия для Android **BIG** умеет сама обходить замедление YouTube (встроенный ByeDPI).
+See which channels are live on YouTube, Twitch and Kick, sort streams by viewer count and check how long each stream has been running. A Telegram dashboard shows who’s live at a glance. The **BIG** Android build includes ByeDPI for YouTube connectivity issues.
 
 <p>
-  <a href="https://github.com/anridro/liveradar/releases/latest"><b>📱 Приложение для Android</b></a> ·
-  <a href="https://github.com/anridro/liveradar/releases/latest"><b>🧩 Скачать расширения Chrome / Firefox (ZIP)</b></a> ·
-  <a href="https://github.com/anridro/liveradar/tree/main/nas"><b>🐳 Сервер для NAS</b></a> ·
-  <a href="https://github.com/anridro/liveradar/tree/main/router"><b>📶 Роутер</b></a>
+  <a href="https://github.com/anridro/liveradar/releases/latest"><b>📱 Android app</b></a> ·
+  <a href="https://github.com/anridro/liveradar/releases/latest"><b>🧩 Browser extension downloads</b></a> ·
+  <a href="https://github.com/anridro/liveradar/tree/main/nas"><b>🐳 NAS server</b></a> ·
+  <a href="https://github.com/anridro/liveradar/tree/main/router"><b>📶 Router (experimental)</b></a>
 </p>
 
 ### 🔭 Tagwatch
 
-Следит за выходом новых версий программ: показывает последний релиз, дату и для каких систем есть сборки (Windows, macOS, Linux, Android). Понимает ссылки GitHub, Gitea, Codeberg и Obtainium, сортирует по дате и раскладывает по платформам, импортирует и экспортирует список пачкой.
+Check the latest release date, version and available builds for Windows, macOS, Linux and Android. Add GitHub, Gitea, Codeberg or Obtainium links, sort by date, group by platform and import or export your list in bulk.
 
 <p>
-  <a href="https://anridro.github.io/tagwatch/"><b>🌐 Открыть онлайн</b></a> ·
-  <a href="https://github.com/anridro/tagwatch/releases/latest"><b>🧩 Расширение для Chrome и Firefox</b></a> ·
-  <a href="https://github.com/anridro/tagwatch#docker-nas-домашний-сервер"><b>🐳 Docker для NAS</b></a>
+  <a href="https://anridro.github.io/tagwatch/"><b>🌐 Open Tagwatch</b></a> ·
+  <a href="https://github.com/anridro/tagwatch/releases/latest"><b>🧩 Browser extension</b></a> ·
+  <a href="https://github.com/anridro/tagwatch#docker-nas-домашний-сервер"><b>🐳 Docker on NAS</b></a>
 </p>
 
 ```sh
 docker run -d --name tagwatch -p 8080:8080 -v ./data:/data ghcr.io/anridro/tagwatch:latest
 ```
 
-### 🐉 Чем пользуюсь
+### 🐉 Tools I use
 
 `Docker` · `Caddy` · `Node.js` · `SQLite` · `Android (Java)` · `C# / .NET` · `Webamp` · `GitHub Actions` · `Telegram Bot API` · `Linux VPS` · `TerraMaster NAS`
-
----
-
-<p align="center"><sub>Тигр 虎 — знак силы и смелости · знак 王 на лбу — «правитель»</sub></p>
