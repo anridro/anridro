@@ -66,6 +66,11 @@ Start the proxy on your phone, open Telegram from TG WS Ram and confirm the conn
 **Android 8.0+** · arm64-v8a · x86_64
 
 <p>
+  <a href="https://raw.githubusercontent.com/anridro/anridro/main/assets/tg-ws-ram-0.2.0.webp"><img src="https://raw.githubusercontent.com/anridro/anridro/main/assets/tg-ws-ram-0.2.0.webp" width="230" alt="TG WS Ram home screen with proxy controls"></a><br>
+  <em>TG WS Ram 0.2.0 · Russian interface</em>
+</p>
+
+<p>
   <a href="https://github.com/anridro/tg-ws-android/releases/latest"><b>📱 Download APK</b></a> ·
   <a href="https://github.com/anridro/tg-ws-android"><b>Setup guide and source code</b></a>
 </p>

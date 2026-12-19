@@ -64,6 +64,11 @@
 **Android 8.0+** · arm64-v8a · x86_64
 
 <p>
+  <a href="https://raw.githubusercontent.com/anridro/anridro/main/assets/tg-ws-ram-0.2.0.webp"><img src="https://raw.githubusercontent.com/anridro/anridro/main/assets/tg-ws-ram-0.2.0.webp" width="230" alt="Главный экран TG WS Ram с кнопками управления прокси"></a><br>
+  <em>Главный экран TG WS Ram 0.2.0</em>
+</p>
+
+<p>
   <a href="https://github.com/anridro/tg-ws-android/releases/latest"><b>📱 Скачать APK</b></a> ·
   <a href="https://github.com/anridro/tg-ws-android/blob/main/README.ru.md"><b>Инструкция и исходный код</b></a>
 </p>
