@@ -15,6 +15,7 @@ I run my own services on a home NAS and a VPS, and use Telegram bots for notific
   <strong>Release downloads</strong><br>
   <a href="https://github.com/anridro/qwidamp/releases"><img alt="Qwidamp" src="https://img.shields.io/github/downloads/anridro/qwidamp/total?label=Qwidamp&color=2ea043"></a>
   <a href="https://github.com/anridro/liveradar/releases"><img alt="LiveRadar" src="https://img.shields.io/github/downloads/anridro/liveradar/total?label=LiveRadar&color=2ea043"></a>
+  <a href="https://github.com/anridro/tg-ws-android/releases"><img alt="TG WS Ram APK downloads" src="https://img.shields.io/github/downloads/anridro/tg-ws-android/total?filter=*.apk&amp;label=TG%20WS%20Ram&amp;color=2ea043"></a>
   <a href="https://github.com/anridro/aimp-yandex-music/releases"><img alt="Yandex Music for AIMP" src="https://img.shields.io/github/downloads/anridro/aimp-yandex-music/total?label=AIMP&color=2ea043"></a>
   <a href="https://github.com/anridro/tagwatch/releases"><img alt="Tagwatch" src="https://img.shields.io/github/downloads/anridro/tagwatch/total?label=Tagwatch&color=2ea043"></a>
 </p>
@@ -25,11 +26,12 @@ I run my own services on a home NAS and a VPS, and use Telegram bots for notific
 
 | | Project | What it does |
 |---|---|---|
-| 📡 | [**LiveRadar**](https://github.com/anridro/liveradar) | Get alerts when YouTube, Twitch or Kick channels go live. Available for Android, browsers, NAS devices and routers. |
 | 🎵 | [**Qwidamp**](https://github.com/anridro/qwidamp) | Play Yandex Music, internet radio and music from your NAS in a classic Winamp-style interface. |
+| 📡 | [**LiveRadar**](https://github.com/anridro/liveradar) | Get alerts when YouTube, Twitch or Kick channels go live. Available for Android, browsers, NAS devices and routers. |
+| <img src="https://raw.githubusercontent.com/anridro/anridro/main/assets/tg-ws-ram.svg" width="22" alt=""> | [**TG WS Ram**](https://github.com/anridro/tg-ws-android) | A local MTProto proxy for Telegram on Android. |
+| 🌦️ | [**WeatherCenter NG**](https://github.com/anridro/WeatherCenterNG/blob/main/README.en.md) | A Windows desktop gadget with a vertical seven-day forecast. Russian interface. Public downloads are on hold pending clarification of redistribution rights. |
 | 🎧 | [**Yandex Music for AIMP**](https://github.com/anridro/aimp-yandex-music) | Listen to Yandex Music directly in AIMP on Windows. *Beta.* |
 | 🔭 | [**Tagwatch**](https://github.com/anridro/tagwatch) | Track software releases across GitHub, Gitea and Codeberg. |
-| 🌦️ | [**WeatherCenter NG**](https://github.com/anridro/WeatherCenterNG/blob/main/README.en.md) | A Windows desktop gadget with a vertical seven-day forecast. Russian interface. Public downloads are on hold pending clarification of redistribution rights. |
 
 ### 🎵 Qwidamp
 
@@ -46,16 +48,6 @@ Switch audio quality up to FLAC during playback, load `.wsz` skins and enjoy Mil
   <a href="https://github.com/anridro/qwidamp/blob/main/CHANGELOG.md"><b>📝 Changelog</b></a>
 </p>
 
-### 🎧 Yandex Music for AIMP
-
-Open My Wave, liked tracks, playlists, search results and charts as regular [AIMP](https://www.aimp.ru) playlists on Windows. Change audio quality up to FLAC from the player menu, rate tracks with keyboard shortcuts and skip AI-generated music. The beta also supports cover art and automatic updates.
-
-<p>
-  <a href="https://github.com/anridro/aimp-yandex-music/releases/tag/v0.1.0-beta.6"><b>⬇ Download the AIMP beta</b></a> ·
-  <a href="https://github.com/anridro/aimp-yandex-music#установка"><b>🔧 Installation guide</b></a> ·
-  <a href="https://github.com/anridro/aimp-yandex-music/blob/main/CHANGELOG.md"><b>📝 Changelog</b></a>
-</p>
-
 ### 📡 LiveRadar
 
 See which channels are live on YouTube, Twitch and Kick, sort streams by viewer count and check how long each stream has been running. A Telegram dashboard shows who’s live at a glance. The **BIG** Android build includes ByeDPI for YouTube connectivity issues.
@@ -65,6 +57,27 @@ See which channels are live on YouTube, Twitch and Kick, sort streams by viewer 
   <a href="https://github.com/anridro/liveradar/releases/latest"><b>🧩 Browser extension downloads</b></a> ·
   <a href="https://github.com/anridro/liveradar/tree/main/nas"><b>🐳 NAS server</b></a> ·
   <a href="https://github.com/anridro/liveradar/tree/main/router"><b>📶 Router (experimental)</b></a>
+</p>
+
+### <img src="https://raw.githubusercontent.com/anridro/anridro/main/assets/tg-ws-ram.svg" width="32" alt=""> TG WS Ram
+
+Start the proxy on your phone, open Telegram from TG WS Ram and confirm the connection. It works over Wi-Fi and mobile data.
+
+**Android 8.0+** · arm64-v8a · x86_64
+
+<p>
+  <a href="https://github.com/anridro/tg-ws-android/releases/latest"><b>📱 Download APK</b></a> ·
+  <a href="https://github.com/anridro/tg-ws-android"><b>Setup guide and source code</b></a>
+</p>
+
+### 🎧 Yandex Music for AIMP
+
+Open My Wave, liked tracks, playlists, search results and charts as regular [AIMP](https://www.aimp.ru) playlists on Windows. Change audio quality up to FLAC from the player menu, rate tracks with keyboard shortcuts and skip AI-generated music. The beta also supports cover art and automatic updates.
+
+<p>
+  <a href="https://github.com/anridro/aimp-yandex-music/releases/tag/v0.1.0-beta.6"><b>⬇ Download the AIMP beta</b></a> ·
+  <a href="https://github.com/anridro/aimp-yandex-music#установка"><b>🔧 Installation guide</b></a> ·
+  <a href="https://github.com/anridro/aimp-yandex-music/blob/main/CHANGELOG.md"><b>📝 Changelog</b></a>
 </p>
 
 ### 🔭 Tagwatch
